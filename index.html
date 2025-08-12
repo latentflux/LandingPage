@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LatentFlux AI</title>
+    <meta name="description" content="Automated pre-launch auditing and real-time monitoring for Google and Meta campaigns." />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <canvas id="starfield"></canvas>
+    <div id="cursor-glow"></div>
+    <div id="spotlight" aria-hidden="true"></div>
+
+    <div id="dynamic-island" class="island">
+      <div class="island__title">
+        <span class="brand">AdFlow Pro</span>
+        <span class="slogan">Audit. Monitor. Optimize.</span>
+      </div>
+      <div class="island__divider"></div>
+      <button id="island-cta" class="btn btn--accent" onclick="document.getElementById('waitlist').scrollIntoView({ behavior: 'smooth' })">Join waitlist</button>
+    </div>
+
+    <main class="page">
+      <section class="hero">
+        <div class="pill">
+          <span class="dot" aria-hidden="true"></span>
+          <span>Pre-launch audits</span>
+          <span class="dot" aria-hidden="true"></span>
+          <span>Real-time monitoring</span>
+          <span class="dot" aria-hidden="true"></span>
+          <span>AI recommendations</span>
+        </div>
+        <h1>Audit. Monitor. Optimize.</h1>
+        <p class="lead">AdFlow Pro automates campaign QA for Google and Meta. 23+ audit rules, continuous monitoring, and instant AI suggestions - all in one place.</p>
+        <div class="cta">
+          <button class="btn btn--accent" onclick="document.getElementById('waitlist').scrollIntoView({ behavior: 'smooth' })">Join the waitlist</button>
+        </div>
+      </section>
+
+      <section class="features" aria-label="Key features">
+        <div class="grid">
+          <article class="card">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <circle cx="12" cy="12" r="5" />
+                <circle cx="12" cy="12" r="2" />
+              </svg>
+            </div>
+            <h3>23+ Audit Rules</h3>
+            <p>Budget validation, targeting conflicts, and creative compliance.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="9" cy="8" r="3" />
+                <path d="M3 19a6 6 0 0 1 12 0" />
+                <circle cx="17" cy="9" r="2.5" />
+                <path d="M14.5 19a5 5 0 0 1 6.5 0" />
+              </svg>
+            </div>
+            <h3>Multi-Platform Support</h3>
+            <p>Google Ads and Meta Ads with unified campaign context.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6 20V10" />
+                <path d="M12 20V6" />
+                <path d="M18 20v-6" />
+                <path d="M3 20h18" />
+              </svg>
+            </div>
+            <h3>Real-time Monitoring</h3>
+            <p>Continuous checks with instant issue detection and alerts.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3l7 4v5c0 5-3.5 9-7 10-3.5-1-7-5-7-10V7l7-4z" />
+              </svg>
+            </div>
+            <h3>Secure & Private</h3>
+            <p>Read-only access. We never modify your ads or settings.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z" />
+              </svg>
+            </div>
+            <h3>Instant Recommendations</h3>
+            <p>AI-powered suggestions for immediate optimization.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+            </div>
+            <h3>Pre-launch Audits</h3>
+            <p>Catch issues before campaigns go live.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="waitlist" class="waitlist" aria-label="Waitlist">
+        <div class="waitlist__panel">
+          <h2>Get early access</h2>
+          <p>Be the first to try new auditing rules, analytics, and integrations. We’ll email you when your spot opens up.</p>
+          <form id="waitlist-form" class="form">
+            <input type="text" name="name" placeholder="Your name" aria-label="Your name" required />
+            <input type="email" name="email" placeholder="Email address" aria-label="Email address" required />
+            <button class="btn btn--accent" type="submit">Join</button>
+          </form>
+          <p id="waitlist-status" class="status" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">© <span id="year"></span> AdFlow Pro • All rights reserved</footer>
+
+    <script src="./main.js"></script>
+  </body>
+  </html>
+
+
